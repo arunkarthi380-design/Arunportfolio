@@ -1,0 +1,88 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family: 'Segoe UI', sans-serif;
+}
+body{
+    background:#0f172a;
+    color:#e2e8f0;
+}
+nav{
+ display:flex;
+ justify-content:space-between;
+ align-items:center;
+ padding:20px 60px;
+ position:sticky;
+ top:0;
+ background:#020617;
+}
+nav h2{
+    color:#38bdf8;
+}
+nav ul{display:flex;
+    list-style:none;
+    gap:25px;
+}
+nav a{text-decoration:none;
+    color:#e2e8f0;
+    font-size:14px;
+}
+nav a:hover{color:#38bdf8;
+}
+
+section{padding:80px 60px;}
+
+#home{
+ display:flex;
+ align-items:center;
+ justify-content:space-between;
+ min-height:90vh;
+}
+
+#home img{
+ width:280px;border-radius:20px;
+ box-shadow:0 0 25px rgba(56,189,248,0.3);
+}
+
+.home-text h1{font-size:42px;color:#38bdf8;}
+.home-text h3{margin:10px 0;color:#94a3b8;}
+.home-text p{margin:15px 0;max-width:500px;}
+
+button{
+ padding:12px 25px;border:none;border-radius:8px;
+ background:#38bdf8;color:#020617;font-weight:bold;
+ cursor:pointer;transition:0.3s;
+}
+button:hover{background:#0ea5e9;}
+
+h2{margin-bottom:25px;color:#38bdf8;}
+
+.card{
+ background:#020617;padding:20px;margin-bottom:20px;
+ border-radius:12px;border:1px solid #1e293b;
+ transition:0.3s;
+}
+.card:hover{transform:translateY(-5px);}
+
+.gallery{
+ display:flex;flex-wrap:wrap;gap:15px;
+}
+.gallery img{
+ width:220px;border-radius:10px;
+}
+
+.contact input, .contact textarea{
+ width:100%;padding:12px;margin-bottom:10px;
+ border-radius:8px;border:none;background:#020617;color:#fff;
+}
+
+footer{
+ text-align:center;padding:20px;background:#020617;
+ margin-top:40px;
+}
+
+@media(max-width:768px){
+ #home{flex-direction:column;text-align:center;gap:30px;}
+ nav{flex-direction:column;gap:10px;}
+}
